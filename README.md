@@ -14,7 +14,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-hosting-dark.svg"><img alt="Data and hosting: MySQL, MariaDB, Supabase, Docker, Nginx, Apache, Vercel." src="assets/stack-data-hosting-light.svg" width="48.5%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-apps-tools-dark.svg"><img alt="Apps and tools: Kotlin, Swift, Flutter, Python, Playwright, Linux CLI, Figma, GitHub, GitLab." src="assets/stack-apps-tools-light.svg" width="48.5%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Languages: English (native), Dutch (native), Polish (native), French (understand), German (a little)." src="assets/languages-light.svg" width="64.9%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Languages: English (native), Dutch (native), Polish (native), French (understand)." src="assets/languages-light.svg" width="64.9%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/interests-dark.svg"><img alt="Interests: Hi-fi audio, Mechanical keyboards, Gaming, PCs and networking." src="assets/interests-light.svg" width="32.2%"></picture>
 <br>
 <a href="mailto:info@borysbabas.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img alt="Let's talk. info@borysbabas.dev" src="assets/contact-light.svg" width="64.9%"></picture></a>
