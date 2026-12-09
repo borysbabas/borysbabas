@@ -6,11 +6,13 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/fact-2-dark.svg"><img alt="Studying: HvA. Software Engineering." src="assets/fact-2-light.svg" width="32.2%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/fact-3-dark.svg"><img alt="Based in: Amsterdam. From Poland." src="assets/fact-3-light.svg" width="32.2%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-1-dark.svg"><img alt="Front end: Vue, Nuxt, React, Next.js, Astro, TypeScript, Tailwind CSS, GSAP, Three.js." src="assets/stack-1-light.svg" width="48.5%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-2-dark.svg"><img alt="Back end: Node.js, Express, Laravel, FastAPI, Java." src="assets/stack-2-light.svg" width="48.5%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-1-dark.svg"><img alt="AI: AI-assisted coding, Claude, OpenAI, Gemini, Ollama, promptfoo." src="assets/stack-1-light.svg" width="97.6%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-3-dark.svg"><img alt="Data and hosting: MySQL, MariaDB, Supabase, Docker, Nginx, Apache, Vercel." src="assets/stack-3-light.svg" width="48.5%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-4-dark.svg"><img alt="Apps and tools: Kotlin, Swift, Flutter, Python, Playwright, Linux CLI, Figma, GitHub, GitLab." src="assets/stack-4-light.svg" width="48.5%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-2-dark.svg"><img alt="Front end: Vue, Nuxt, React, Next.js, Astro, TypeScript, Tailwind CSS, GSAP, Three.js." src="assets/stack-2-light.svg" width="48.5%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-3-dark.svg"><img alt="Back end: Node.js, Express, Laravel, FastAPI, Java." src="assets/stack-3-light.svg" width="48.5%"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-4-dark.svg"><img alt="Data and hosting: MySQL, MariaDB, Supabase, Docker, Nginx, Apache, Vercel." src="assets/stack-4-light.svg" width="48.5%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-5-dark.svg"><img alt="Apps and tools: Kotlin, Swift, Flutter, Python, Playwright, Linux CLI, Figma, GitHub, GitLab." src="assets/stack-5-light.svg" width="48.5%"></picture>
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Languages: English (native), Dutch (native), Polish (native), French (understand), German (a little)." src="assets/languages-light.svg" width="64.9%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/interests-dark.svg"><img alt="Interests: Hi-fi audio, Mechanical keyboards, Gaming, PCs and networking." src="assets/interests-light.svg" width="32.2%"></picture>
